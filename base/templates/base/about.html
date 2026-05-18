@@ -1,0 +1,27 @@
+{% extends 'base/layout.html' %}
+
+{% block title %}About | Shourya Thakur{% endblock %}
+
+{% block content %}
+<section class="page-card">
+  <p class="eyebrow">About</p>
+  <h1>Academic Details</h1>
+
+  <div class="details-grid">
+    <div class="detail-item">
+      <span>College Name</span>
+      <strong>{{ college_name }}</strong>
+    </div>
+    <div class="detail-item">
+      <span>Branch</span>
+      <strong>{{ branch }}</strong>
+    </div>
+    <div class="detail-item">
+      <span>Semester</span>
+      <strong>{{ semester }}</strong>
+    </div>
+  </div>
+
+  <a class="btn primary" href="{% url 'home' %}">Back Home</a>
+</section>
+{% endblock %}

@@ -1,0 +1,39 @@
+{% extends 'base/layout.html' %}
+{% load static %}
+
+{% block title %}Home | Shourya Thakur{% endblock %}
+
+{% block content %}
+<section class="hero">
+  <div class="hero-copy">
+    <p class="eyebrow">Student Portfolio</p>
+    <h1>{{ student_name }}</h1>
+    <p class="course">{{ course_name }}</p>
+
+    {% if placed %}
+      <p class="status success">Congratulations! You are placed.</p>
+    {% else %}
+      <p class="status">Keep Practicing!</p>
+    {% endif %}
+
+    <div class="actions">
+      <a class="btn primary" href="{% url 'about' %}">View About</a>
+      <a class="btn ghost" href="mailto:rajputjonty2727@gmail.com">Contact Me</a>
+    </div>
+  </div>
+
+  <div class="profile-panel">
+    <img src="{% static 'base/img/profile.svg' %}" alt="{{ student_name }} profile image">
+  </div>
+</section>
+
+<section class="skills-section">
+  <p class="eyebrow">Skills</p>
+  <h2>Tools I am learning and building with</h2>
+  <div class="skills-grid">
+    {% for skill in skills %}
+      <span class="skill-pill">{{ skill }}</span>
+    {% endfor %}
+  </div>
+</section>
+{% endblock %}
