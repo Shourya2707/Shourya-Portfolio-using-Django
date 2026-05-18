@@ -3,75 +3,148 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Shourya Thakur | Student Portfolio</title>
+  <title>Shourya Thakur | Portfolio</title>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Space+Mono:wght@400;700&family=Syne:wght@400;600;700;800&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="static/base/css/style.css">
 </head>
 <body>
-  <nav class="site-nav">
-    <a class="brand" href="#home">ST<span>.portfolio</span></a>
-    <div class="nav-links">
-      <a href="#home">Home</a>
-      <a href="#about">About</a>
-      <a href="#skills">Skills</a>
-    </div>
+  <nav>
+    <a class="nav-logo" href="#home">ST<span>.dev</span></a>
+    <ul class="nav-links">
+      <li><a href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#resume">Resume</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
   </nav>
 
-  <main>
-    <section class="hero" id="home">
-      <div class="hero-copy">
-        <p class="eyebrow">Student Portfolio</p>
-        <h1>Shourya Thakur</h1>
-        <p class="course">B.Tech Computer Science and Engineering student building clean, useful software with Python, Django, Java, and C++.</p>
-        <p class="status success">Congratulations! You are placed.</p>
+  <section id="home" class="hero-section">
+    <div class="hero-grid-bg"></div>
+    <div class="hero-content">
+      <div class="hero-tag">Available for opportunities</div>
+      <h1 class="hero-name">Shourya <span>Thakur</span></h1>
+      <p class="hero-desc">
+        B.Tech Computer Science and Engineering student at LPU building real-world systems, from OS-level security tools to AI-powered web apps.
+      </p>
+      <p class="placement-message">Congratulations! You are placed.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn-primary">View Projects</a>
+        <a href="#contact" class="btn-outline">Get In Touch</a>
+      </div>
+    </div>
 
-        <div class="actions">
-          <a class="btn primary" href="#about">View About</a>
-          <a class="btn ghost" href="mailto:rajputjonty2727@gmail.com">Contact Me</a>
-        </div>
+    <div class="hero-photo-card">
+      <img src="static/base/img/profile.jpeg" alt="Shourya Thakur profile image">
+      <div>
+        <strong>Computer Science and Engineering</strong>
+        <span>Lovely Professional University · 6th Semester</span>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <div class="section-label">01 - About</div>
+    <h2 class="section-title">Background & Journey</h2>
+    <div class="about-grid">
+      <div class="about-text">
+        <p>I'm <strong>Shourya Thakur</strong>, a B.Tech Computer Science & Engineering student at <strong>Lovely Professional University</strong>, Phagwara, Punjab.</p>
+        <p>I build systems that solve real problems, whether that is detecting OS-level security threats in real time or helping readers digest books faster with AI.</p>
+        <p>Outside of code, I've contributed to community development through NSS camps and the Earth Saviors Foundation NGO, and participated in the Gigabit Hackathon at LPU.</p>
       </div>
 
-      <div class="profile-panel">
-        <img src="static/base/img/profile.svg" alt="Shourya Thakur profile image">
+      <div class="about-certs">
+        <h3>Academic Details</h3>
+        <div class="cert-item"><span></span><p><strong>College:</strong> Lovely Professional University</p></div>
+        <div class="cert-item"><span></span><p><strong>Branch:</strong> Computer Science and Engineering</p></div>
+        <div class="cert-item"><span></span><p><strong>Semester:</strong> 6th Semester</p></div>
       </div>
-    </section>
+    </div>
+  </section>
 
-    <section class="page-card" id="about">
-      <p class="eyebrow">About</p>
-      <h2>Academic Details</h2>
-
-      <div class="details-grid">
-        <div class="detail-item">
-          <span>College Name</span>
-          <strong>Lovely Professional University</strong>
-        </div>
-        <div class="detail-item">
-          <span>Branch</span>
-          <strong>Computer Science and Engineering</strong>
-        </div>
-        <div class="detail-item">
-          <span>Semester</span>
-          <strong>6th Semester</strong>
-        </div>
-      </div>
-    </section>
-
-    <section class="skills-section" id="skills">
-      <p class="eyebrow">Skills</p>
-      <h2>Tools I am learning and building with</h2>
+  <section id="skills" class="wide-section">
+    <div class="section-inner">
+      <div class="section-label">02 - Skills</div>
+      <h2 class="section-title">Languages & Tools</h2>
       <div class="skills-grid">
-        <span class="skill-pill">Python</span>
-        <span class="skill-pill">C++</span>
-        <span class="skill-pill">Java</span>
-        <span class="skill-pill">Django</span>
-        <span class="skill-pill">Flask</span>
-        <span class="skill-pill">MySQL</span>
-        <span class="skill-pill">Git</span>
-        <span class="skill-pill">Linux</span>
+        <span class="skill-tag">Python</span>
+        <span class="skill-tag">C++</span>
+        <span class="skill-tag">Java</span>
+        <span class="skill-tag">Django</span>
+        <span class="skill-tag">Flask</span>
+        <span class="skill-tag">Bootstrap</span>
+        <span class="skill-tag">BeautifulSoup</span>
+        <span class="skill-tag">MySQL</span>
+        <span class="skill-tag">SQLite3</span>
+        <span class="skill-tag">Linux</span>
+        <span class="skill-tag">Git</span>
+        <span class="skill-tag">Matplotlib</span>
       </div>
-    </section>
-  </main>
+    </div>
+  </section>
+
+  <section id="projects">
+    <div class="section-label">03 - Projects</div>
+    <h2 class="section-title">Featured Work</h2>
+    <div class="projects-grid">
+      <article class="project-card">
+        <div class="project-num">Project_01 / Feb 2026</div>
+        <h3>Real-Time OS Security Event Logger</h3>
+        <p>A comprehensive system capturing and analyzing OS-level security events in real time, built for threat detection and forensic analysis.</p>
+        <div class="project-stack">
+          <span>Python</span><span>SQLite3</span><span>Matplotlib</span><span>PyYAML</span>
+        </div>
+        <a href="https://github.com/Shourya2707" target="_blank" rel="noreferrer">View on GitHub</a>
+      </article>
+
+      <article class="project-card">
+        <div class="project-num">Project_02 / Sept 2025</div>
+        <h3>AI-Powered Book Summarizer</h3>
+        <p>A full-stack web app that generates concise, structured book summaries from multiple sources using Google Gemini.</p>
+        <div class="project-stack">
+          <span>Flask</span><span>BeautifulSoup</span><span>Gemini</span><span>Bootstrap</span>
+        </div>
+        <a href="https://github.com/Shourya2707" target="_blank" rel="noreferrer">View on GitHub</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="resume" class="wide-section resume-section">
+    <div class="section-inner">
+      <div class="section-label">04 - Resume</div>
+      <h2 class="section-title">Download My CV</h2>
+      <p>Get a full picture of my education, experience, skills, and projects in one place.</p>
+      <a href="resume/Shourya CV.pdf" download class="btn-primary">Download Resume</a>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="section-label">05 - Contact</div>
+    <h2 class="section-title">Let's Connect</h2>
+    <div class="contact-grid">
+      <div class="contact-info">
+        <p>I'm open to internships, collaborations, and interesting projects. Whether you want to talk code, ideas, or opportunities, my inbox is open.</p>
+        <a href="mailto:rajputjonty2727@gmail.com" class="contact-link">rajputjonty2727@gmail.com</a>
+        <a href="https://www.linkedin.com/in/shourya2707/" target="_blank" rel="noreferrer" class="contact-link">linkedin.com/in/shourya2707</a>
+        <a href="https://github.com/Shourya2707" target="_blank" rel="noreferrer" class="contact-link">github.com/Shourya2707</a>
+        <a href="tel:+917696250528" class="contact-link">+91 76962 50528</a>
+      </div>
+      <form class="contact-form">
+        <label>Your Name<input type="text" placeholder="Jane Smith"></label>
+        <label>Email<input type="email" placeholder="jane@company.com"></label>
+        <label>Message<textarea placeholder="I'd love to discuss..."></textarea></label>
+        <a href="mailto:rajputjonty2727@gmail.com" class="btn-primary">Send Message</a>
+      </form>
+    </div>
+  </section>
+
+  <footer>
+    <span>© 2026 Shourya Thakur</span>
+    <span>Built with Django, HTML, CSS</span>
+    <span>Phagwara, Punjab</span>
+  </footer>
 </body>
 </html>

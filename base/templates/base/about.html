@@ -3,25 +3,14 @@
 {% block title %}About | Shourya Thakur{% endblock %}
 
 {% block content %}
-<section class="page-card">
-  <p class="eyebrow">About</p>
+<section class="detail-page">
+  <div class="section-label">Django About Page</div>
   <h1>Academic Details</h1>
-
-  <div class="details-grid">
-    <div class="detail-item">
-      <span>College Name</span>
-      <strong>{{ college_name }}</strong>
-    </div>
-    <div class="detail-item">
-      <span>Branch</span>
-      <strong>{{ branch }}</strong>
-    </div>
-    <div class="detail-item">
-      <span>Semester</span>
-      <strong>{{ semester }}</strong>
-    </div>
+  <div class="about-certs">
+    <div class="cert-item"><span></span><p><strong>College Name:</strong> {{ college_name }}</p></div>
+    <div class="cert-item"><span></span><p><strong>Branch:</strong> {{ branch }}</p></div>
+    <div class="cert-item"><span></span><p><strong>Semester:</strong> {{ semester }}</p></div>
   </div>
-
-  <a class="btn primary" href="{% url 'home' %}">Back Home</a>
+  <a class="btn-primary" href="{% url 'home' %}">Back to Portfolio</a>
 </section>
 {% endblock %}
